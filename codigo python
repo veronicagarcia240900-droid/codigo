@@ -1,0 +1,7 @@
+print("Alex está triste y piensa qué hacer...")
+opcion=input("1. Hablar con un amigo  2. Quedarse en silencio: ")
+
+if opcion=="1":
+    print("Habla con su amigo y se siente mejor.")
+else:
+    print("Se queda en silencio y sigue estando triste .")
